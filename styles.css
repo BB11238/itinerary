@@ -1,118 +1,215 @@
 :root{
-  --brown:#2f1204;
-  --brown-light:#8b4a24;
-  --tan:#f7f1e8;
-  --card:#ffffff;
-  --border:#e7ddd2;
+2
+--brown:#2f1204;
+3
+--brown-light:#8b4a24;
+4
+--tan:#f7f1e8;
+5
+--card:#ffffff;
+6
+--border:#e7ddd2;
+7
 }
-
+8
+ 
+9
 *{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+10
+margin:0;
+11
+padding:0;
+12
+box-sizing:border-box;
+13
 }
-
+14
+ 
+15
 body{
-  background:var(--tan);
-  font-family:Georgia, serif;
-  color:#2b2b2b;
+16
+background:var(--tan);
+17
+font-family:Georgia, serif;
+18
+color:#2b2b2b;
+19
 }
-
+20
+ 
+21
 .topbar{
-  background:var(--brown);
-  color:white;
-  padding:20px 30px;
+22
+background:var(--brown);
+23
+color:white;
+24
+padding:20px 30px;
+25
 }
-
+26
+ 
+27
 .topbar h1{
-  font-size:2rem;
+28
+font-size:2rem;
+29
 }
-
+30
+ 
+31
 .topbar p{
-  margin-top:5px;
-  opacity:.9;
+32
+margin-top:5px;
+33
+opacity:.9;
+34
 }
-
+35
+ 
+36
 .layout{
-  display:flex;
-  min-height:100vh;
+37
+display:flex;
+38
+min-height:100vh;
+39
 }
-
+40
+ 
+41
 .sidebar{
-  width:320px;
-  border-right:1px solid var(--border);
-  background:#efe7dc;
-  overflow-y:auto;
-  padding:20px;
+42
+width:320px;
+43
+border-right:1px solid var(--border);
+44
+background:#efe7dc;
+45
+overflow-y:auto;
+46
+padding:20px;
+47
 }
-
+48
+ 
+49
 .content{
-  flex:1;
-  padding:30px;
+50
+flex:1;
+51
+padding:30px;
+52
 }
-
+53
+ 
+54
 .city-label{
-  display:inline-block;
-  background:#d8ebff;
-  color:#1e4e8c;
-  border-radius:6px;
-  padding:4px 8px;
-  font-size:.8rem;
-  margin-bottom:10px;
+55
+display:inline-block;
+56
+background:#d8ebff;
+57
+color:#1e4e8c;
+58
+border-radius:6px;
+59
+padding:4px 8px;
+60
+font-size:.8rem;
+61
+margin-bottom:10px;
+62
 }
-
+63
+ 
+64
 .nav-item{
-  background:white;
-  border-radius:10px;
-  padding:15px;
-  margin-bottom:12px;
-  cursor:pointer;
-  border:1px solid var(--border);
+65
+background:white;
+66
+border-radius:10px;
+67
+padding:15px;
+68
+margin-bottom:12px;
+69
+cursor:pointer;
+70
+border:1px solid var(--border);
+71
 }
-
+72
+ 
+73
 .nav-item:hover{
-  border-color:var(--brown-light);
+74
+border-color:var(--brown-light);
+75
 }
-
-.nav-item.active{
-  border-color:var(--brown);
-  background:#fffaf4;
-}
-
+76
+ 
+77
 .day-title{
-  font-size:2.4rem;
-  margin-bottom:10px;
-  color:var(--brown);
+78
+font-size:2.4rem;
+79
+margin-bottom:10px;
+80
+color:var(--brown);
+81
 }
-
+82
+ 
+83
 .day-date{
-  color:#666;
-  margin-bottom:30px;
+84
+color:#666;
+85
+margin-bottom:30px;
+86
 }
-
+87
+ 
+88
 .stop-card{
-  background:var(--card);
-  border-radius:12px;
-  margin-bottom:18px;
-  padding:18px;
-  border:1px solid var(--border);
+89
+background:white;
+90
+border-radius:12px;
+91
+margin-bottom:18px;
+92
+padding:18px;
+93
+border:1px solid var(--border);
+94
 }
-
+95
+ 
+96
 .stop-time{
-  color:var(--brown-light);
-  font-weight:bold;
+97
+color:var(--brown-light);
+98
+font-weight:bold;
+99
 }
-
+100
+ 
+101
 .stop-name{
-  font-size:1.2rem;
-  margin:8px 0;
+102
+font-size:1.2rem;
+103
+margin:8px 0;
+104
 }
-
+105
+ 
+106
 .stop-text{
-  color:#666;
-}
-
-@media (max-width:800px){
-  .layout{flex-direction:column;}
-  .sidebar{width:100%;border-right:none;border-bottom:1px solid var(--border);}
+107
+color:#666;
+108
 }
