@@ -1,0 +1,243 @@
+{
+  "tripName": "Swiss Lakes & Italy",
+  "dates": "Sept 3-18, 2026",
+  "travelers": 2,
+  "days": [
+    {
+      "id": 1,
+      "city": "Lugano",
+      "date": "Thu, Sept 3",
+      "title": "Milan \u2192 Lugano Arrival",
+      "stops": [
+        { "time": "16:19", "name": "Train Milano Centrale \u2192 Lugano Centrale", "description": "Depart Milan 16:19, arrive Lugano 17:54." },
+        { "time": "18:10", "name": "Airbnb Check-in", "description": "3 Piazza Indipendenza" },
+        { "time": "19:00", "name": "Lakeside Promenade & Piazza Riforma", "description": "Evening walk around the lake." },
+        { "time": "20:00", "name": "Aperitivo at Caff\u00e8 al Portone", "description": "Classic first-night aperitivo." },
+        { "time": "21:00", "name": "Dinner at Ristorante Federale", "description": "Traditional Ticino cuisine." }
+      ]
+    },
+    {
+      "id": 2,
+      "city": "Lugano",
+      "date": "Fri, Sept 4",
+      "title": "Friday Market & Monte San Salvatore",
+      "stops": [
+        { "time": "09:00", "name": "Friday Market", "description": "Piazza della Riforma" },
+        { "time": "10:30", "name": "Monte San Salvatore Funicular", "description": "Scenic ride to summit." },
+        { "time": "11:30", "name": "Summit Trail", "description": "Panoramic lake views." },
+        { "time": "13:30", "name": "Lunch at Grotto Figini", "description": "Local Swiss-Ticino cuisine." },
+        { "time": "15:30", "name": "Lake Lugano Cruise", "description": "Afternoon lake exploration." },
+        { "time": "20:00", "name": "Dinner at Osteria Orologio", "description": "Lugano old town." }
+      ]
+    },
+    {
+      "id": 3,
+      "city": "Lugano",
+      "date": "Sat, Sept 5",
+      "title": "Gandria & Monte Br\u00e8",
+      "stops": [
+        { "time": "08:30", "name": "Breakfast at the Apartment", "description": "Coffee and pastries before heading out." },
+        { "time": "09:30", "name": "Boat to Gandria", "description": "Ferry along the eastern shore to the car-free fishing village." },
+        { "time": "10:30", "name": "Olive Trail Walk", "description": "Lakeside path from Gandria back toward Castagnola." },
+        { "time": "13:00", "name": "Lunch at Grotto dei Pescatori", "description": "Waterside terrace in Gandria." },
+        { "time": "15:00", "name": "Monte Br\u00e8 Funicular", "description": "Ride up for the sunniest viewpoint in Switzerland." },
+        { "time": "17:00", "name": "Br\u00e8 Village Art Walk", "description": "Open-air sculptures and murals in the hilltop village." },
+        { "time": "20:00", "name": "Dinner at Antica Osteria del Porto", "description": "Fish and risotto by the Cassarate river mouth." }
+      ]
+    },
+    {
+      "id": 4,
+      "city": "Lugano",
+      "date": "Sun, Sept 6",
+      "title": "Morcote & Swissminiatur",
+      "stops": [
+        { "time": "09:00", "name": "Bus to Morcote", "description": "Ride down the Ceresio peninsula." },
+        { "time": "09:45", "name": "Santa Maria del Sasso", "description": "Climb the stone staircase to the church above the lake." },
+        { "time": "11:30", "name": "Scherrer Park", "description": "Terraced botanical garden with Mediterranean plantings." },
+        { "time": "13:00", "name": "Lunch in Morcote", "description": "Lakefront arcade restaurants." },
+        { "time": "15:00", "name": "Swissminiatur, Melide", "description": "Miniature Switzerland on the way back." },
+        { "time": "18:00", "name": "Sunset at Parco Ciani", "description": "Last Lugano evening in the lakeside park." },
+        { "time": "20:00", "name": "Farewell Dinner at Ciani", "description": "Pack tonight \u2014 early train tomorrow." }
+      ]
+    },
+    {
+      "id": 5,
+      "city": "Venice",
+      "date": "Mon, Sept 7",
+      "title": "Lugano \u2192 Venice",
+      "stops": [
+        { "time": "08:00", "name": "Check-out & Walk to Station", "description": "Leave the Piazza Indipendenza apartment." },
+        { "time": "08:52", "name": "Train Lugano \u2192 Milano Centrale", "description": "Arrive Milan approx. 10:10." },
+        { "time": "11:05", "name": "Frecciarossa Milano \u2192 Venezia S. Lucia", "description": "Arrive Venice approx. 13:30." },
+        { "time": "14:00", "name": "Vaporetto Line 1 to Hotel", "description": "Grand Canal ride as the first sightseeing." },
+        { "time": "15:30", "name": "Hotel Check-in", "description": "Drop bags, freshen up." },
+        { "time": "17:00", "name": "First Walk: Rialto to San Marco", "description": "Orientation stroll through the main sestieri." },
+        { "time": "20:00", "name": "Dinner at Osteria alle Testiere", "description": "Small seafood osteria \u2014 reserve ahead." }
+      ]
+    },
+    {
+      "id": 6,
+      "city": "Venice",
+      "date": "Tue, Sept 8",
+      "title": "San Marco & Doge's Palace",
+      "stops": [
+        { "time": "08:30", "name": "Piazza San Marco Early", "description": "The square before the crowds arrive." },
+        { "time": "09:00", "name": "St. Mark's Basilica", "description": "Pre-booked entry; see the golden mosaics and Pala d'Oro." },
+        { "time": "11:00", "name": "Doge's Palace & Bridge of Sighs", "description": "State rooms, armory, and the prison crossing." },
+        { "time": "13:30", "name": "Lunch at Bacaro cicchetti crawl", "description": "Small plates and ombra wine near Campo San Luca." },
+        { "time": "15:30", "name": "Campanile di San Marco", "description": "Elevator to the top for lagoon views." },
+        { "time": "17:00", "name": "Teatro La Fenice", "description": "Self-guided audio tour of the opera house." },
+        { "time": "20:00", "name": "Dinner in Castello", "description": "Quieter neighborhood away from the piazza." }
+      ]
+    },
+    {
+      "id": 7,
+      "city": "Venice",
+      "date": "Wed, Sept 9",
+      "title": "Murano, Burano & Torcello",
+      "stops": [
+        { "time": "08:45", "name": "Vaporetto Line 12 from Fondamente Nove", "description": "Full-day island hop \u2014 buy a day pass." },
+        { "time": "09:30", "name": "Murano Glass Furnace Demo", "description": "Watch glassblowing, then the Museo del Vetro." },
+        { "time": "11:30", "name": "Ferry to Burano", "description": "Lace island with painted fishermen's houses." },
+        { "time": "13:00", "name": "Lunch at Trattoria al Gatto Nero", "description": "Risotto de go and lagoon fish \u2014 reserve ahead." },
+        { "time": "15:00", "name": "Torcello & Santa Maria Assunta", "description": "Byzantine mosaics on the oldest settled island." },
+        { "time": "17:30", "name": "Return Ferry to Venice", "description": "Golden-hour crossing back across the lagoon." },
+        { "time": "20:00", "name": "Dinner in Cannaregio", "description": "Fondamenta della Misericordia canal-side." }
+      ]
+    },
+    {
+      "id": 8,
+      "city": "Venice",
+      "date": "Thu, Sept 10",
+      "title": "Dorsoduro, Art & Gondola",
+      "stops": [
+        { "time": "09:00", "name": "Gallerie dell'Accademia", "description": "Venetian masters: Bellini, Titian, Tintoretto, Veronese." },
+        { "time": "11:30", "name": "Peggy Guggenheim Collection", "description": "Modern art in the Palazzo Venier dei Leoni." },
+        { "time": "13:00", "name": "Lunch on Campo Santa Margherita", "description": "Student-quarter square, casual and lively." },
+        { "time": "15:00", "name": "Santa Maria della Salute", "description": "Baroque basilica at the tip of Dorsoduro." },
+        { "time": "16:30", "name": "Squero di San Trovaso", "description": "Historic gondola boatyard viewed from across the rio." },
+        { "time": "18:00", "name": "Gondola Ride", "description": "Back-canal route from a quieter stazio." },
+        { "time": "20:00", "name": "Dinner at Zattere", "description": "Waterfront tables facing Giudecca." }
+      ]
+    },
+    {
+      "id": 9,
+      "city": "Florence",
+      "date": "Fri, Sept 11",
+      "title": "Venice \u2192 Florence",
+      "stops": [
+        { "time": "09:00", "name": "Check-out & Vaporetto to S. Lucia", "description": "Last Grand Canal run with luggage." },
+        { "time": "10:25", "name": "Frecciarossa Venezia \u2192 Firenze S.M.N.", "description": "Arrive Florence approx. 12:30." },
+        { "time": "13:00", "name": "Hotel Check-in", "description": "Central location near the Duomo." },
+        { "time": "14:00", "name": "Lunch at Mercato Centrale", "description": "Upstairs food hall \u2014 pick and mix." },
+        { "time": "16:00", "name": "Piazza del Duomo Walk-around", "description": "Exterior of the cathedral, baptistery, and campanile." },
+        { "time": "18:00", "name": "Ponte Vecchio at Golden Hour", "description": "Cross to the Oltrarno and back." },
+        { "time": "20:00", "name": "Dinner at Trattoria Sostanza", "description": "Butter chicken and bistecca \u2014 reserve ahead." }
+      ]
+    },
+    {
+      "id": 10,
+      "city": "Florence",
+      "date": "Sat, Sept 12",
+      "title": "Uffizi & Renaissance Florence",
+      "stops": [
+        { "time": "08:15", "name": "Uffizi Gallery", "description": "Timed entry: Botticelli, Leonardo, Caravaggio." },
+        { "time": "11:30", "name": "Piazza della Signoria & Loggia dei Lanzi", "description": "Open-air sculpture gallery." },
+        { "time": "12:30", "name": "Lunch at All'Antico Vinaio", "description": "Schiacciata sandwiches on Via dei Neri." },
+        { "time": "14:30", "name": "Palazzo Vecchio", "description": "Salone dei Cinquecento and the tower climb." },
+        { "time": "17:00", "name": "Santa Croce", "description": "Tombs of Michelangelo, Galileo, and Machiavelli." },
+        { "time": "19:00", "name": "Aperitivo in Santo Spirito", "description": "Cross the river for the evening crowd." },
+        { "time": "20:30", "name": "Dinner in the Oltrarno", "description": "Artisan quarter trattorias." }
+      ]
+    },
+    {
+      "id": 11,
+      "city": "Florence",
+      "date": "Sun, Sept 13",
+      "title": "Duomo Climb & Accademia",
+      "stops": [
+        { "time": "08:30", "name": "Brunelleschi's Dome Climb", "description": "463 steps \u2014 reserved time slot required." },
+        { "time": "10:30", "name": "Baptistery of San Giovanni", "description": "Gates of Paradise and ceiling mosaics." },
+        { "time": "11:30", "name": "Museo dell'Opera del Duomo", "description": "Original Ghiberti doors and Donatello sculpture." },
+        { "time": "13:30", "name": "Lunch near San Lorenzo", "description": "Trippa or ribollita at a neighborhood spot." },
+        { "time": "15:30", "name": "Galleria dell'Accademia", "description": "Michelangelo's David and the Prisoners." },
+        { "time": "18:00", "name": "Piazzale Michelangelo Sunset", "description": "Walk or bus up for the classic city panorama." },
+        { "time": "20:30", "name": "Dinner near Piazza Santo Spirito", "description": "Late Tuscan dinner after sunset." }
+      ]
+    },
+    {
+      "id": 12,
+      "city": "Florence",
+      "date": "Mon, Sept 14",
+      "title": "Tuscany Day Trip: Siena & San Gimignano",
+      "stops": [
+        { "time": "08:00", "name": "Depart Florence", "description": "Small-group tour or rental car into Chianti." },
+        { "time": "09:30", "name": "Siena: Piazza del Campo", "description": "The shell-shaped square and Torre del Mangia." },
+        { "time": "10:30", "name": "Siena Duomo", "description": "Striped marble interior and inlaid marble floor." },
+        { "time": "13:00", "name": "Chianti Winery Lunch", "description": "Tasting with lunch among the vineyards." },
+        { "time": "15:30", "name": "San Gimignano", "description": "Medieval towers and Piazza della Cisterna gelato." },
+        { "time": "18:30", "name": "Return to Florence", "description": "Evening arrival back in the city." },
+        { "time": "20:30", "name": "Light Dinner", "description": "Easy meal \u2014 pack for Rome tonight." }
+      ]
+    },
+    {
+      "id": 13,
+      "city": "Rome",
+      "date": "Tue, Sept 15",
+      "title": "Florence \u2192 Rome",
+      "stops": [
+        { "time": "09:00", "name": "Check-out", "description": "Leave bags or head straight to the station." },
+        { "time": "10:15", "name": "Frecciarossa Firenze \u2192 Roma Termini", "description": "Arrive Rome approx. 11:50." },
+        { "time": "12:30", "name": "Hotel Check-in", "description": "Base near Monti or Centro Storico." },
+        { "time": "14:00", "name": "Lunch in Monti", "description": "Neighborhood trattoria near Via dei Serpenti." },
+        { "time": "16:00", "name": "Trevi Fountain & Pantheon", "description": "Afternoon orientation walk through the centro." },
+        { "time": "18:00", "name": "Piazza Navona", "description": "Bernini's Four Rivers fountain at dusk." },
+        { "time": "20:30", "name": "Dinner in Trastevere", "description": "Cacio e pepe and carbonara across the river." }
+      ]
+    },
+    {
+      "id": 14,
+      "city": "Rome",
+      "date": "Wed, Sept 16",
+      "title": "Ancient Rome",
+      "stops": [
+        { "time": "08:30", "name": "Colosseum", "description": "Timed entry \u2014 arena floor access if booked." },
+        { "time": "10:30", "name": "Roman Forum", "description": "Via Sacra, Temple of Saturn, House of the Vestals." },
+        { "time": "12:00", "name": "Palatine Hill", "description": "Imperial palaces and views over the Circus Maximus." },
+        { "time": "13:30", "name": "Lunch near Cavour", "description": "Quick pasta before the afternoon." },
+        { "time": "15:30", "name": "Capitoline Museums", "description": "Michelangelo's piazza and the she-wolf." },
+        { "time": "18:00", "name": "Aventine Keyhole & Orange Garden", "description": "Sunset view of St. Peter's dome." },
+        { "time": "20:30", "name": "Dinner in Testaccio", "description": "Roman classics in the old slaughterhouse quarter." }
+      ]
+    },
+    {
+      "id": 15,
+      "city": "Rome",
+      "date": "Thu, Sept 17",
+      "title": "Vatican City",
+      "stops": [
+        { "time": "08:00", "name": "Vatican Museums", "description": "Early entry \u2014 Pio-Clementino, Raphael Rooms." },
+        { "time": "10:30", "name": "Sistine Chapel", "description": "Michelangelo's ceiling and Last Judgment." },
+        { "time": "11:30", "name": "St. Peter's Basilica", "description": "Piet\u00e0, Bernini's baldachin, papal altar." },
+        { "time": "13:00", "name": "St. Peter's Dome Climb", "description": "551 steps, or elevator to the terrace." },
+        { "time": "14:30", "name": "Lunch in Prati", "description": "Pizza al taglio or a sit-down near Via Cola di Rienzo." },
+        { "time": "16:30", "name": "Castel Sant'Angelo", "description": "Hadrian's mausoleum turned papal fortress." },
+        { "time": "20:00", "name": "Final Dinner in Rome", "description": "Last big meal of the trip \u2014 reserve ahead." }
+      ]
+    },
+    {
+      "id": 16,
+      "city": "Rome",
+      "date": "Fri, Sept 18",
+      "title": "Departure Day",
+      "stops": [
+        { "time": "08:00", "name": "Breakfast & Packing", "description": "Final coffee at the corner bar." },
+        { "time": "09:30", "name": "Last Walk: Villa Borghese", "description": "Gardens and the Pincio terrace over Piazza del Popolo." },
+        { "time": "11:00", "name": "Hotel Check-out", "description": "Store luggage if the flight is later." },
+        { "time": "12:00", "name": "Souvenir Stop", "description": "Via del Corso or a Monti artisan shop." },
+        { "time": "14:00", "name": "Leonardo Express to FCO", "description": "32 minutes from Roma Termini to the airport." },
+        { "time": "17:00", "name": "Flight Home", "description": "Arrive at least 3 hours before an intercontinental departure." }
+      ]
+    }
+  ]
+}
